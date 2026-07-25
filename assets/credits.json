@@ -1,0 +1,200 @@
+{
+  "doctor-hero": {
+    "src": "assets/img/doctor-hero.jpg",
+    "title": "Jinan",
+    "creator": "Walt Stoneburner",
+    "creator_url": "https://www.flickr.com/photos/8404611@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/8404611@N06/3413603682",
+    "source": "flickr"
+  },
+  "doctor": {
+    "src": "assets/img/doctor.jpg",
+    "title": "EU smiling mature doctor woman holding stethoscope on flag of European Union background",
+    "creator": "EU-Ukraine cooperation",
+    "creator_url": "https://www.flickr.com/photos/149400054@N04",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/149400054@N04/54436448593",
+    "source": "flickr"
+  },
+  "service-rinoplastia": {
+    "src": "assets/img/service-rinoplastia.jpg",
+    "title": "A Random Woman's Mouth 38",
+    "creator": "MouthGuy2013",
+    "creator_url": "https://www.flickr.com/photos/93852896@N04",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/93852896@N04/51818663099",
+    "source": "flickr"
+  },
+  "service-blefaroplastia": {
+    "src": "assets/img/service-blefaroplastia.jpg",
+    "title": "beautiful faces",
+    "creator": "tommerton2010",
+    "creator_url": "https://www.flickr.com/photos/58842866@N08",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/58842866@N08/5388133631",
+    "source": "flickr"
+  },
+  "service-lipopapada": {
+    "src": "assets/img/service-lipopapada.jpg",
+    "title": "A Random Girl's Mouth 7",
+    "creator": "MouthGuy2013",
+    "creator_url": "https://www.flickr.com/photos/93852896@N04",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/93852896@N04/55351460073",
+    "source": "flickr"
+  },
+  "service-mentoplastia": {
+    "src": "assets/img/service-mentoplastia.jpg",
+    "title": "<div class='fn'> Head, figurine</div>",
+    "creator": "Unknown authorUnknown author",
+    "creator_url": "https://www.flickr.com/photos/78428166@N00",
+    "license": "by",
+    "license_version": "4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=84177942",
+    "source": "wikimedia"
+  },
+  "ba-rino-antes": {
+    "src": "assets/img/ba-rino-antes.jpg",
+    "title": "Cheetah Portrait, Ol Pejeta Conservancy, Kenya (51165925965)",
+    "creator": ". Ray in Manila",
+    "creator_url": "https://www.flickr.com/people/21186555@N07",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=115174744",
+    "source": "wikimedia"
+  },
+  "ba-rino-despues": {
+    "src": "assets/img/ba-rino-despues.jpg",
+    "title": "Nose Spooning",
+    "creator": "liquene",
+    "creator_url": "https://www.flickr.com/photos/28807271@N04",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/28807271@N04/4007206041",
+    "source": "flickr"
+  },
+  "ba-blefaroplastia-antes": {
+    "src": "assets/img/ba-blefaroplastia-antes.jpg",
+    "title": "<div class='fn'> Modern strap fitting</div>",
+    "creator": "The Portable Antiquities Scheme, Lucy Shipley, 2020-02-05 11:35:14",
+    "creator_url": "https://www.flickr.com/photos/200781279@N05",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=95988585",
+    "source": "wikimedia"
+  },
+  "ba-blefaroplastia-despues": {
+    "src": "assets/img/ba-blefaroplastia-despues.jpg",
+    "title": "Victorica",
+    "creator": "madeleine♥",
+    "creator_url": "https://www.flickr.com/photos/65541069@N05",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/65541069@N05/8701362278",
+    "source": "flickr"
+  },
+  "ba-mentoplastia-antes": {
+    "src": "assets/img/ba-mentoplastia-antes.jpg",
+    "title": "GOLDEN PHEASANT",
+    "creator": "whologwhy",
+    "creator_url": "https://www.flickr.com/photos/60417477@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/60417477@N00/5028212362",
+    "source": "flickr"
+  },
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "Renovations raise the bar for Presidio community member medical care",
+    "creator": "Presidio of Monterey: DLIFLC & USAG",
+    "creator_url": "https://www.flickr.com/photos/38345529@N05",
+    "license": "pdm",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/38345529@N05/4496536769",
+    "source": "flickr"
+  },
+  "service-bichectomia": {
+    "src": "assets/img/service-bichectomia.jpg",
+    "title": "Ear",
+    "creator": "Katie Tegtmeyer",
+    "creator_url": "https://www.flickr.com/photos/44538772@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/44538772@N00/141407045",
+    "source": "flickr"
+  },
+  "service-botox": {
+    "src": "assets/img/service-botox.jpg",
+    "title": "Victorian Dermatology & Surgery",
+    "creator": "andmine",
+    "creator_url": "https://www.flickr.com/photos/52743124@N04",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/52743124@N04/4905579359",
+    "source": "flickr"
+  },
+  "service-orl": {
+    "src": "assets/img/service-orl.jpg",
+    "title": "A U.S. doctor examines local national children at the Kuk Chenar Clinic, Baghlan-I Jadid",
+    "creator": "ResoluteSupportMedia",
+    "creator_url": "https://www.flickr.com/photos/29456680@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/29456680@N06/5972500883",
+    "source": "flickr"
+  },
+  "ba-bichectomia-antes": {
+    "src": "assets/img/ba-bichectomia-antes.jpg",
+    "title": "Ear",
+    "creator": "Katie Tegtmeyer",
+    "creator_url": "https://www.flickr.com/photos/44538772@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/44538772@N00/141407045",
+    "source": "flickr"
+  },
+  "ba-bichectomia-despues": {
+    "src": "assets/img/ba-bichectomia-despues.jpg",
+    "title": "Young beautiful smiling woman relaxing on white couch.",
+    "creator": "LyndaSanchez",
+    "creator_url": "https://www.flickr.com/photos/93963757@N05",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/93963757@N05/8550834719",
+    "source": "flickr"
+  },
+  "ba-mentoplastia-despues": {
+    "src": "assets/img/ba-mentoplastia-despues.jpg",
+    "title": "Chin Up",
+    "creator": "TheeErin",
+    "creator_url": "https://www.flickr.com/photos/27073477@N00",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/27073477@N00/274865885",
+    "source": "flickr"
+  }
+}
